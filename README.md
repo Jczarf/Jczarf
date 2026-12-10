@@ -17,13 +17,13 @@ Por aqui reúno meus projetos pessoais, atividades da faculdade e experimentos c
 
 ## 🚀 Projeto em destaque
 
-### [MediaFlow](https://github.com/Jczarf/MediaFlow)
+<h3><a href="https://github.com/Jczarf/MediaFlow"><img src="https://raw.githubusercontent.com/Jczarf/MediaFlow/main/docs/assets/marca/logo.svg" width="28" height="28" align="middle" alt="Logo do MediaFlow"> MediaFlow</a></h3>
 
 Aplicação de código aberto para baixar, recortar e organizar vídeos e áudios no computador e no Android. É um projeto pessoal em que venho praticando interfaces, integração com ferramentas externas, testes e distribuição de software.
 
 <p align="center">
   <a href="https://github.com/Jczarf/MediaFlow">
-    <img src="https://raw.githubusercontent.com/Jczarf/MediaFlow/main/docs/assets/marca/social.jpg" width="100%" alt="MediaFlow — apresentação oficial do aplicativo para computador e Android">
+    <img src="https://raw.githubusercontent.com/Jczarf/MediaFlow/70e1eac2a9f619d667362f391bd11b4c48118af5/docs/assets/marca/social.jpg" width="100%" alt="MediaFlow — apresentação oficial do aplicativo para computador e Android">
   </a>
 </p>
 
