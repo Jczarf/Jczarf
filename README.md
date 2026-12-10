@@ -1,40 +1,38 @@
-<div align="center">
-
 # Júlio Cézar
 
 Estudante de Ciência da Computação · Técnico em Desenvolvimento de Sistemas
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-J%C3%BAlio%20C%C3%A9zar-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/j%C3%BAlio-c%C3%A9zar-0a26152b2/)
 
-</div>
-
 ## 👋 Sobre mim
 
-Uso Linux no dia a dia. Aqui mantenho meus projetos pessoais e os exercícios da graduação.
+Gosto de tecnologia, inteligência artificial e de entender a lógica por trás das coisas. Tenho interesse no desenvolvimento de soluções e nas aplicações práticas da computação. Uso Linux no dia a dia.
 
 ## 🚀 Projeto em destaque
 
-<h3><a href="https://github.com/Jczarf/MediaFlow"><img src="https://raw.githubusercontent.com/Jczarf/MediaFlow/main/docs/assets/marca/logo.svg" width="24" height="24" align="middle" alt="">  MediaFlow</a></h3>
+<p><a href="https://github.com/Jczarf/MediaFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mediaflow-titulo-escuro.svg"><img src="assets/mediaflow-titulo-claro.svg" width="148" height="32" alt="MediaFlow"></picture></a></p>
 
 Projeto pessoal de código aberto para baixar, recortar e organizar vídeos e áudios. Tem biblioteca local, fila de downloads e reprodução de áudio, com versões para Windows, Linux e Android.
 
-<p align="center">
+<p>
   <a href="https://github.com/Jczarf/MediaFlow">
-    <img src="https://raw.githubusercontent.com/Jczarf/MediaFlow/70e1eac2a9f619d667362f391bd11b4c48118af5/docs/assets/marca/social.jpg" width="100%" alt="MediaFlow — apresentação oficial do aplicativo para computador e Android">
+    <img src="https://raw.githubusercontent.com/Jczarf/MediaFlow/70e1eac2a9f619d667362f391bd11b4c48118af5/docs/assets/marca/social.jpg" width="560" alt="MediaFlow — apresentação oficial do aplicativo para computador e Android">
   </a>
 </p>
 
 ![Windows](https://img.shields.io/badge/Windows-2563EB?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMXYxMUgwem0xMyAwaDExdjExSDEzek0wIDEzaDExdjExSDB6bTEzIDBoMTF2MTFIMTN6Ii8%2BPC9zdmc%2B&logoColor=white)  ![Linux](https://img.shields.io/badge/Linux-E1B82D?style=flat&logo=linux&logoColor=black)  ![Android](https://img.shields.io/badge/Android-238636?style=flat&logo=android&logoColor=white)  [![MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-64748B?style=flat)](https://github.com/Jczarf/MediaFlow/blob/main/LICENSE)
 
-[Código e documentação](https://github.com/Jczarf/MediaFlow) · [Versões para download](https://github.com/Jczarf/MediaFlow/releases)
+[![Código e documentação](https://img.shields.io/badge/C%C3%B3digo%20e%20documenta%C3%A7%C3%A3o-30363D?style=flat&logo=github&logoColor=white)](https://github.com/Jczarf/MediaFlow) [![Downloads](https://img.shields.io/badge/Downloads-8E1C2A?style=flat)](https://github.com/Jczarf/MediaFlow/releases)
 
 **Tecnologias do projeto**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-D8B300?style=flat&logo=javascript&logoColor=black) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-287437?style=flat&logo=ffmpeg&logoColor=white) ![yt-dlp](https://img.shields.io/badge/yt-dlp-495057?style=flat&logo=yt-dlp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-D8B300?style=flat&logo=javascript&logoColor=black) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-287437?style=flat&logo=ffmpeg&logoColor=white) ![yt-dlp](https://img.shields.io/badge/yt--dlp-495057?style=flat)
 
 ## 📚 Faculdade
 
-No repositório [**Faculdade**](https://github.com/Jczarf/Faculdade), organizo exercícios e atividades da graduação, incluindo lógica de programação, funções e recursividade em C.
+Exercícios e atividades da graduação, incluindo lógica de programação, funções e recursividade em C.
+
+[![Repositório Faculdade](https://img.shields.io/badge/Faculdade-30363D?style=flat&logo=github&logoColor=white)](https://github.com/Jczarf/Faculdade)
 
 ## 🛠️ Tecnologias e estudos
 
@@ -52,6 +50,6 @@ No repositório [**Faculdade**](https://github.com/Jczarf/Faculdade), organizo e
 
 Ferramentas utilizadas em estudos, exercícios e projetos pessoais.
 
-<p align="center">
+<p>
   <img src="assets/terminal.gif" alt="Cursor de terminal animado" width="56" height="26">
 </p>
